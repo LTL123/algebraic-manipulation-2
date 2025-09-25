@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algebraic Card Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Algebraic Card Game</h1>
+        <div class="game-area">
+            <div class="target">
+                <h2>Target Polynomial</h2>
+                <p id="target-polynomial"></p>
+            </div>
+            <div class="current-hand">
+                <h2>Current Hand</h2>
+                <p id="current-card"></p>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="draw-card">Draw Next Card</button>
+            <button id="new-game">New Game</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
